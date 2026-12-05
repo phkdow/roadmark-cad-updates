@@ -1,0 +1,13 @@
+{
+  "format": 2,
+  "appId": "com.hobby.roadmarkcad",
+  "version": "0.4.66",
+  "platform": "win32",
+  "arch": "x64",
+  "electron": "44.9.0",
+  "file": "app-0.4.66.asar",
+  "size": 39355961,
+  "sha512": "f85ce0feed830f84d913db0338959d090a1bc3ffd2d92bd5f7c67044280a81d5a65eaef3035fc3ca1b06aadfa231379ddef75830fd9c895137ab7c27461e6f11",
+  "made": "2026-12-05T11:33:00.156Z",
+  "notes": "・ヘルプに、「開く」で使える形式（RoadMark CAD・SXF・JWW・DXF）と、「名前を付けて保存」で使える形式を書き足しました。"
+}
