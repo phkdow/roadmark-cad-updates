@@ -1,0 +1,13 @@
+{
+  "format": 2,
+  "appId": "com.hobby.roadmarkcad",
+  "version": "0.4.69",
+  "platform": "win32",
+  "arch": "x64",
+  "electron": "44.9.0",
+  "file": "app-0.4.69.asar",
+  "size": 41265835,
+  "sha512": "bafbfb7cb87446ce211ef49bb870a35ecc1d457e4b4b572a02fcb5a1b67f8a8d77f04e6004eea9162db7815bf6622af9b580a020dcd824d1f921e30d6b3b6caa",
+  "made": "2026-12-09T01:51:50.218Z",
+  "notes": "・「略図SVG書き出し」を追加しました。図面で囲んだ範囲を、出来形管理図表の略図欄に貼れるSVGで書き出します（印刷スタイルどおりの色と線、背景は透明、文字も図形にします）。ファイルメニューと、出力タブの「図面・PDF」から使えます。"
+}
